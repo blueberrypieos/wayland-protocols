@@ -1,0 +1,2 @@
+foreign-arch staging/alpha-modifier/alpha-modifier-v1\.xml The alpha blending protocol. A text file for every architecture.
+foreign-arch usr/share/wayland-protocols/staging/alpha-modifier/alpha-modifier-v1\.xml The installed copy of the alpha blending protocol.

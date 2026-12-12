@@ -1,0 +1,427 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: wayland-protocols
+Upstream-Contact: https://gitlab.freedesktop.org/wayland/wayland-protocols/-/issues
+Source: https://gitlab.freedesktop.org/wayland/wayland-protocols
+ tag 1.49 (commit ee78491a237eaff9389a0ccf8680521d074407d3)
+Files-Excluded: *
+Files-Included:
+ COPYING
+ meson.build
+ meson_options.txt
+ stable/linux-dmabuf/linux-dmabuf-v1.xml
+ stable/presentation-time/presentation-time.xml
+ stable/tablet/tablet-v2.xml
+ stable/viewporter/viewporter.xml
+ stable/xdg-shell/xdg-shell.xml
+ staging/alpha-modifier/alpha-modifier-v1.xml
+ staging/color-management/color-management-v1.xml
+ staging/color-representation/color-representation-v1.xml
+ staging/commit-timing/commit-timing-v1.xml
+ staging/content-type/content-type-v1.xml
+ staging/cursor-shape/cursor-shape-v1.xml
+ staging/drm-lease/drm-lease-v1.xml
+ staging/ext-background-effect/ext-background-effect-v1.xml
+ staging/ext-data-control/ext-data-control-v1.xml
+ staging/ext-foreign-toplevel-list/ext-foreign-toplevel-list-v1.xml
+ staging/ext-idle-notify/ext-idle-notify-v1.xml
+ staging/ext-image-capture-source/ext-image-capture-source-v1.xml
+ staging/ext-image-copy-capture/ext-image-copy-capture-v1.xml
+ staging/ext-session-lock/ext-session-lock-v1.xml
+ staging/ext-transient-seat/ext-transient-seat-v1.xml
+ staging/ext-workspace/ext-workspace-v1.xml
+ staging/fifo/fifo-v1.xml
+ staging/fractional-scale/fractional-scale-v1.xml
+ staging/linux-drm-syncobj/linux-drm-syncobj-v1.xml
+ staging/pointer-warp/pointer-warp-v1.xml
+ staging/security-context/security-context-v1.xml
+ staging/single-pixel-buffer/single-pixel-buffer-v1.xml
+ staging/tearing-control/tearing-control-v1.xml
+ staging/xdg-activation/xdg-activation-v1.xml
+ staging/xdg-dialog/xdg-dialog-v1.xml
+ staging/xdg-session-management/xdg-session-management-v1.xml
+ staging/xdg-system-bell/xdg-system-bell-v1.xml
+ staging/xdg-toplevel-drag/xdg-toplevel-drag-v1.xml
+ staging/xdg-toplevel-icon/xdg-toplevel-icon-v1.xml
+ staging/xdg-toplevel-tag/xdg-toplevel-tag-v1.xml
+ staging/xwayland-shell/xwayland-shell-v1.xml
+ unstable/fullscreen-shell/fullscreen-shell-unstable-v1.xml
+ unstable/idle-inhibit/idle-inhibit-unstable-v1.xml
+ unstable/input-method/input-method-unstable-v1.xml
+ unstable/input-timestamps/input-timestamps-unstable-v1.xml
+ unstable/keyboard-shortcuts-inhibit/keyboard-shortcuts-inhibit-unstable-v1.xml
+ unstable/linux-dmabuf/linux-dmabuf-unstable-v1.xml
+ unstable/linux-explicit-synchronization/linux-explicit-synchronization-unstable-v1.xml
+ unstable/pointer-constraints/pointer-constraints-unstable-v1.xml
+ unstable/pointer-gestures/pointer-gestures-unstable-v1.xml
+ unstable/primary-selection/primary-selection-unstable-v1.xml
+ unstable/relative-pointer/relative-pointer-unstable-v1.xml
+ unstable/tablet/tablet-unstable-v1.xml
+ unstable/tablet/tablet-unstable-v2.xml
+ unstable/text-input/text-input-unstable-v1.xml
+ unstable/text-input/text-input-unstable-v3.xml
+ unstable/xdg-decoration/xdg-decoration-unstable-v1.xml
+ unstable/xdg-foreign/xdg-foreign-unstable-v1.xml
+ unstable/xdg-foreign/xdg-foreign-unstable-v2.xml
+ unstable/xdg-output/xdg-output-unstable-v1.xml
+ unstable/xdg-shell/xdg-shell-unstable-v5.xml
+ unstable/xdg-shell/xdg-shell-unstable-v6.xml
+ unstable/xwayland-keyboard-grab/xwayland-keyboard-grab-unstable-v1.xml
+
+Files: *
+Copyright: 2008-2013 Kristian Høgsberg
+ 2010-2013 Intel Corporation
+ 2013 Rafael Antognolli
+ 2013 Jasper St. Pierre
+ 2014 Jonas Ådahl
+ 2014 Jason Ekstrand
+ 2014-2015 Collabora, Ltd.
+ 2015 Red Hat Inc.
+License: MIT
+
+Files: stable/linux-dmabuf/linux-dmabuf-v1.xml
+ unstable/linux-dmabuf/linux-dmabuf-unstable-v1.xml
+Copyright: 2014, 2015 Collabora, Ltd.
+License: MIT
+
+Files: stable/presentation-time/presentation-time.xml
+Copyright: 2013-2014 Collabora, Ltd.
+License: MIT
+
+Files: stable/tablet/tablet-v2.xml
+Copyright: 2014 Stephen "Lyude" Chandler Paul
+ 2015-2024 Red Hat, Inc.
+License: MIT
+
+Files: stable/viewporter/viewporter.xml
+Copyright: 2013-2016 Collabora, Ltd.
+License: MIT
+
+Files: stable/xdg-shell/xdg-shell.xml
+Copyright: 2008-2013 Kristian Høgsberg
+ 2013 Rafael Antognolli
+ 2013 Jasper St. Pierre
+ 2010-2013 Intel Corporation
+ 2015-2017 Samsung Electronics Co., Ltd
+ 2015-2017 Red Hat Inc.
+License: MIT
+
+Files: staging/alpha-modifier/alpha-modifier-v1.xml
+ staging/xdg-toplevel-tag/xdg-toplevel-tag-v1.xml
+Copyright: 2024 Xaver Hugl
+License: MIT
+
+Files: staging/color-management/color-management-v1.xml
+Copyright: 2019 Sebastian Wick
+ 2019 Erwin Burema
+ 2020 AMD
+ 2020-2024 Collabora, Ltd.
+ 2024 Xaver Hugl
+ 2022-2025 Red Hat, Inc.
+License: MIT
+
+Files: staging/color-representation/color-representation-v1.xml
+Copyright: 2022 Simon Ser
+ 2022 Red Hat, Inc.
+ 2022 Collabora, Ltd.
+ 2022-2025 Red Hat, Inc.
+License: MIT
+
+Files: staging/commit-timing/commit-timing-v1.xml
+ staging/fifo/fifo-v1.xml
+Copyright: 2023 Valve Corporation
+License: MIT
+
+Files: staging/content-type/content-type-v1.xml
+Copyright: 2021 Emmanuel Gil Peyrot
+ 2022 Xaver Hugl
+License: MIT
+
+Files: staging/cursor-shape/cursor-shape-v1.xml
+Copyright: 2018 The Chromium Authors
+ 2023 Simon Ser
+License: MIT
+
+Files: staging/drm-lease/drm-lease-v1.xml
+Copyright: 2018 NXP
+ 2019 Status Research & Development GmbH.
+ 2021 Xaver Hugl
+License: MIT
+
+Files: staging/ext-background-effect/ext-background-effect-v1.xml
+Copyright: 2015 Martin Gräßlin
+ 2015 Marco Martin
+ 2020 Vlad Zahorodnii
+ 2024 Xaver Hugl
+License: MIT
+
+Files: staging/ext-data-control/ext-data-control-v1.xml
+Copyright: 2018 Simon Ser
+ 2019 Ivan Molodetskikh
+ 2024 Neal Gompa
+License: HPND-sell-variant
+
+Files: staging/ext-foreign-toplevel-list/ext-foreign-toplevel-list-v1.xml
+Copyright: 2018 Ilia Bozhinov
+ 2020 Isaac Freund
+ 2022 wb9688
+ 2023 i509VCB
+License: HPND-sell-variant
+
+Files: staging/ext-idle-notify/ext-idle-notify-v1.xml
+Copyright: 2015 Martin Gräßlin
+ 2022 Simon Ser
+License: MIT
+
+Files: staging/ext-image-capture-source/ext-image-capture-source-v1.xml
+Copyright: 2022 Andri Yngvason
+ 2024 Simon Ser
+License: MIT
+
+Files: staging/ext-image-copy-capture/ext-image-copy-capture-v1.xml
+Copyright: 2021-2023 Andri Yngvason
+ 2024 Simon Ser
+License: MIT
+
+Files: staging/ext-session-lock/ext-session-lock-v1.xml
+Copyright: 2021 Isaac Freund
+License: MIT
+
+Files: staging/ext-transient-seat/ext-transient-seat-v1.xml
+Copyright: 2020-2023 Andri Yngvason
+License: MIT
+
+Files: staging/ext-workspace/ext-workspace-v1.xml
+Copyright: 2019 Christopher Billington
+ 2020 Ilia Bozhinov
+ 2022 Victoria Brekenfeld
+License: HPND-sell-variant
+
+Files: staging/fractional-scale/fractional-scale-v1.xml
+Copyright: 2022 Kenny Levinsen
+License: MIT
+
+Files: staging/linux-drm-syncobj/linux-drm-syncobj-v1.xml
+Copyright: 2016 The Chromium Authors.
+ 2017 Intel Corporation
+ 2018 Collabora, Ltd
+ 2021 Simon Ser
+License: MIT
+
+Files: staging/pointer-warp/pointer-warp-v1.xml
+Copyright: 2024 Neal Gompa
+ 2024 Xaver Hugl
+ 2024 Matthias Klumpp
+ 2024 Vlad Zahorodnii
+License: MIT
+
+Files: staging/security-context/security-context-v1.xml
+Copyright: 2021 Simon Ser
+License: MIT
+
+Files: staging/single-pixel-buffer/single-pixel-buffer-v1.xml
+Copyright: 2022 Simon Ser
+License: MIT
+
+Files: staging/tearing-control/tearing-control-v1.xml
+Copyright: 2021 Xaver Hugl
+License: MIT
+
+Files: staging/xdg-activation/xdg-activation-v1.xml
+Copyright: 2020 Aleix Pol Gonzalez <aleixpol@kde.org>
+ 2020 Carlos Garnacho <carlosg@gnome.org>
+License: MIT
+
+Files: staging/xdg-dialog/xdg-dialog-v1.xml
+Copyright: 2023 Carlos Garnacho
+License: MIT
+
+Files: staging/xdg-session-management/xdg-session-management-v1.xml
+Copyright: 2018 Mike Blumenkrantz
+ 2018 Samsung Electronics Co., Ltd
+ 2018 Red Hat Inc.
+License: MIT
+
+Files: staging/xdg-system-bell/xdg-system-bell-v1.xml
+Copyright: 2016, 2023 Red Hat
+License: MIT
+
+Files: staging/xdg-toplevel-drag/xdg-toplevel-drag-v1.xml
+Copyright: 2023 David Redondo
+License: MIT
+
+Files: staging/xdg-toplevel-icon/xdg-toplevel-icon-v1.xml
+Copyright: 2023-2024 Matthias Klumpp
+ 2024 David Edmundson
+License: MIT
+
+Files: staging/xwayland-shell/xwayland-shell-v1.xml
+Copyright: 2022 Joshua Ashton
+License: MIT
+
+Files: unstable/fullscreen-shell/fullscreen-shell-unstable-v1.xml
+Copyright: 2016 Yong Bakos
+ 2015 Jason Ekstrand
+ 2015 Jonas Ådahl
+License: MIT
+
+Files: unstable/idle-inhibit/idle-inhibit-unstable-v1.xml
+Copyright: 2015 Samsung Electronics Co., Ltd
+License: MIT
+
+Files: unstable/input-method/input-method-unstable-v1.xml
+ unstable/text-input/text-input-unstable-v1.xml
+Copyright: 2012, 2013 Intel Corporation
+License: MIT
+
+Files: unstable/input-timestamps/input-timestamps-unstable-v1.xml
+Copyright: 2017 Collabora, Ltd.
+License: MIT
+
+Files: unstable/keyboard-shortcuts-inhibit/keyboard-shortcuts-inhibit-unstable-v1.xml
+ unstable/xdg-output/xdg-output-unstable-v1.xml
+ unstable/xwayland-keyboard-grab/xwayland-keyboard-grab-unstable-v1.xml
+Copyright: 2017 Red Hat Inc.
+License: MIT
+
+Files: unstable/linux-explicit-synchronization/linux-explicit-synchronization-unstable-v1.xml
+Copyright: 2016 The Chromium Authors.
+ 2017 Intel Corporation
+ 2018 Collabora, Ltd
+License: MIT
+
+Files: unstable/pointer-constraints/pointer-constraints-unstable-v1.xml
+ unstable/relative-pointer/relative-pointer-unstable-v1.xml
+Copyright: 2014 Jonas Ådahl
+ 2015 Red Hat Inc.
+License: MIT
+
+Files: unstable/pointer-gestures/pointer-gestures-unstable-v1.xml
+Copyright: 2015, 2021 Red Hat Inc.
+License: HPND-sell-variant
+
+Files: unstable/primary-selection/primary-selection-unstable-v1.xml
+Copyright: 2015, 2016 Red Hat
+License: MIT
+
+Files: unstable/tablet/tablet-unstable-v1.xml
+ unstable/tablet/tablet-unstable-v2.xml
+Copyright: 2014 Stephen "Lyude" Chandler Paul
+ 2015-2016 Red Hat, Inc.
+License: MIT
+
+Files: unstable/text-input/text-input-unstable-v3.xml
+Copyright: 2012, 2013 Intel Corporation
+ 2015, 2016 Jan Arne Petersen
+ 2017, 2018 Red Hat, Inc.
+ 2018 Purism SPC
+License: HPND-sell-variant
+
+Files: unstable/xdg-decoration/xdg-decoration-unstable-v1.xml
+Copyright: 2018 Simon Ser
+License: MIT
+
+Files: unstable/xdg-foreign/xdg-foreign-unstable-v1.xml
+ unstable/xdg-foreign/xdg-foreign-unstable-v2.xml
+Copyright: 2015-2016 Red Hat Inc.
+License: MIT
+
+Files: unstable/xdg-shell/xdg-shell-unstable-v5.xml
+ unstable/xdg-shell/xdg-shell-unstable-v6.xml
+Copyright: 2008-2013 Kristian Høgsberg
+ 2013 Rafael Antognolli
+ 2013 Jasper St. Pierre
+ 2010-2013 Intel Corporation
+License: MIT
+
+Files: debian/*
+Copyright: 2026 The Blueberry Pie OS Authors
+License: BSD-2-Clause
+
+Files: debian/patches/*
+Copyright: 2008-2013 Kristian Høgsberg
+ 2010-2013 Intel Corporation
+ 2013 Rafael Antognolli
+ 2013 Jasper St. Pierre
+ 2014 Jonas Ådahl
+ 2014 Jason Ekstrand
+ 2014-2015 Collabora, Ltd.
+ 2015 Red Hat Inc.
+ 2026 The Blueberry Pie OS Authors
+License: MIT
+
+Files: debian/build/obj/meson-private/wayland-protocols.pc
+Copyright: 2008-2013 Kristian Høgsberg
+ 2010-2013 Intel Corporation
+ 2013 Rafael Antognolli
+ 2013 Jasper St. Pierre
+ 2014 Jonas Ådahl
+ 2014 Jason Ekstrand
+ 2014-2015 Collabora, Ltd.
+ 2015 Red Hat Inc.
+License: MIT
+
+License: BSD-2-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions are
+ met:
+ .
+ 1. Redistributions of source code must retain the above copyright
+ notice, this list of conditions and the following disclaimer.
+ .
+ 2. Redistributions in binary form must reproduce the above copyright
+ notice, this list of conditions and the following disclaimer in the
+ documentation and/or other materials provided with the distribution.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+ IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+ TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+ PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+ HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+ TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+ PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+ LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+ NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: HPND-sell-variant
+ Permission to use, copy, modify, distribute, and sell this
+ software and its documentation for any purpose is hereby granted
+ without fee, provided that the above copyright notice appear in
+ all copies and that both that copyright notice and this permission
+ notice appear in supporting documentation, and that the name of
+ the copyright holders not be used in advertising or publicity
+ pertaining to distribution of the software without specific,
+ written prior permission.  The copyright holders make no
+ representations about the suitability of this software for any
+ purpose.  It is provided "as is" without express or implied
+ warranty.
+ .
+ THE COPYRIGHT HOLDERS DISCLAIM ALL WARRANTIES WITH REGARD TO THIS
+ SOFTWARE, INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
+ FITNESS, IN NO EVENT SHALL THE COPYRIGHT HOLDERS BE LIABLE FOR ANY
+ SPECIAL, INDIRECT OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+ WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN
+ AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
+ ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+ THIS SOFTWARE.
+
+License: MIT
+ Permission is hereby granted, free of charge, to any person obtaining a
+ copy of this software and associated documentation files (the "Software"),
+ to deal in the Software without restriction, including without limitation
+ the rights to use, copy, modify, merge, publish, distribute, sublicense,
+ and/or sell copies of the Software, and to permit persons to whom the
+ Software is furnished to do so, subject to the following conditions:
+ .
+ The above copyright notice and this permission notice (including the next
+ paragraph) shall be included in all copies or substantial portions of the
+ Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.  IN NO EVENT SHALL
+ THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+ DEALINGS IN THE SOFTWARE.

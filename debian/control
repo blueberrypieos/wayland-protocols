@@ -1,0 +1,23 @@
+Source: wayland-protocols
+Section: community/devel
+Priority: optional
+Maintainer: Maxwell <maxwell@blueberrypieos.com>
+Build-Depends: pietoolchain-host (>= 0.3.3), pietoolchain-sdk (>= 0.3.1),
+ meson (>= 0.58.0), ninja-build:native
+Standards-Version: 4.7.4
+Homepage: https://gitlab.freedesktop.org/wayland/wayland-protocols
+Vcs-Git: https://github.com/blueberrypieos/wayland-protocols.git -b blueberry-pie-os/latest
+Vcs-Browser: https://github.com/blueberrypieos/wayland-protocols
+Rules-Requires-Root: no
+
+Package: wayland-protocols
+Architecture: darwin-arm64
+Description: Wayland protocol extensions
+ Stable, staging and unstable Wayland protocol descriptions in XML.
+
+Package: wayland-protocols-dev
+Section: community/libdevel
+Architecture: darwin-arm64
+Depends: wayland-protocols (= ${binary:Version})
+Description: Wayland protocol extensions: development metadata
+ The pkg-config file for locating the installed Wayland protocol XML files.
